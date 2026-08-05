@@ -2,7 +2,7 @@
  
 Turning raw sales data into executive-level insights using SQL and Snowflake.
  
-<img width="1400" height="350" alt="Image" src="https://github.com/user-attachments/assets/e30154b1-c3b9-43df-a250-29b5b0140cd8" />
+<img width="1774" height="887" alt="Image" src="https://github.com/user-attachments/assets/1797f563-fc9a-44e5-8308-0d3b7ab9d56b" />
  
  
 <h2>Project Overview</h2>
