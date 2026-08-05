@@ -1,0 +1,41 @@
+/* This query provides a quarterly sales summary for an entertainment venue using a July–June fiscal year. 
+The report combines box office ticket sales with food and beverage revenue to provide a comprehensive view of sales performance. */
+
+SELECT SAC.EVENT AS Event
+,LAT.EVENT_START AS Date
+,MONTHNAME(LAT.EVENT_START) AS Event_Month
+,YEAR(LAT.EVENT_START) AS Event_Year
+,DAYNAME(LAT.EVENT_START) AS Event_DOW
+,LAT.GENRE AS Genre
+,LAT.SITE AS Site
+,LAT.EVENT_START AS Event_Start
+,LAT.EVENT_END AS Event_End
+,LAT.TOTAL_TICKETS AS Total_Tix
+,LAT.DROP_COUNT 
+,LAT.DROP_COUNT/LAT.TOTAL_TICKETS AS Drop_vs_Gross
+,LAT.GROSS_TICKET_SALES AS Gross_Tix_Sales$
+,SAC.GROSS_SALES  
+,SAC.ITEMS 
+,SAC.SERVICE_CHARGES
+,SAC.RETURNS
+,SAC.DISCOUNTS_COMPS
+,SAC.NET_SALES
+,SAC.GIFT_CARD_SALES
+,SAC.TAX
+,SAC.TIP
+,SAC.REFUNDS_BY_AMOUNT
+,SAC.TOTAL
+,SAC.TOTAL_COLLECTED
+,SAC.CASH
+,SAC.CARD
+,SAC.OTHER
+,SAC.GIFT_CARD
+,SAC.FEES
+,SAC.NET_TOTAL
+,SAC.CASH_APP
+FROM SALES_AND_COLLECTIONS SAC LEFT JOIN 
+       LAT ON UPPER(SAC.EVENT)=UPPER(LAT.ACT) 
+WHERE LAT.EVENT_START BETWEEN '2026-06-01' AND '2026-06-30'
+ORDER BY 2
+;
+
