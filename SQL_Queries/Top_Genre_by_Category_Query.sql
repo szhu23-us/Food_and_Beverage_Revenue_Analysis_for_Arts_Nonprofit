@@ -87,7 +87,6 @@ FROM
     
      UNION 
 
-
 --TGBC: NON-ALCOHOLIC
 SELECT * 
 FROM
