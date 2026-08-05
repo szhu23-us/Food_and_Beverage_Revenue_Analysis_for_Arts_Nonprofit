@@ -147,7 +147,6 @@ This query generates a quarterly sales report by combining box office revenue wi
 - Improve financial forecasting
  
 <br />
-
  
 <h2>Business Impact</h2>
  
